@@ -140,6 +140,7 @@ USB 케이블이 데이터 전송을 지원하는지 확인하고, 다른 USB �
 
 > [!CAUTION]
 > **NAMO 기기를 공개 인터넷에 절대로 노출하지 마세요.** 공유기의 포트 포워딩이나 DMZ, 공인 IP 직접 연결, 공개 리버스 프록시 또는 인터넷 터널로 NAMO 대시보드와 API를 외부에 공개하면 안 됩니다. HTTPS를 적용해도 기기 자체를 인터넷에 직접 노출하는 방식은 안전하지 않습니다. 외부에서 접속해야 한다면 개별 NAMO 주소를 공개하지 말고, 신뢰할 수 있는 로컬 네트워크에 접속하는 VPN을 사용하세요.
+> 자세한 구성 원칙은 [네트워크와 보안](Network-Security-ko)을 확인하세요.
 
 - NAMO 기기마다 서로 다른 ESPHome API 키를 사용하세요.
 - 신뢰할 수 있는 로컬 네트워크에서 NAMO를 사용하세요.
@@ -152,3 +153,4 @@ USB 케이블이 데이터 전송을 지원하는지 확인하고, 다른 USB �
 - [Home Assistant 연동](Home-Assistant-ko)
 - [기기 업데이트·백업·복구](Firmware-Backup-Recovery-ko)
 - [문제 해결](Troubleshooting-ko)
+- [네트워크와 보안](Network-Security-ko)

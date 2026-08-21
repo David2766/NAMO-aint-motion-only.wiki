@@ -134,5 +134,7 @@ ESPHome 통합은 물리 기기마다 유지됩니다. 같은 설치 환경에 �
 
 - [시작하기](Getting-Started-ko)
 - [대시보드 사용법](Dashboard-Guide-ko)
+- [상태와 용어](Status-Glossary-ko)
+- [네트워크와 보안](Network-Security-ko)
 - [다중 기기 연결과 좌표 융합](Multi-Device-Setup-ko)
 - [문제 해결과 FAQ](Troubleshooting-ko)

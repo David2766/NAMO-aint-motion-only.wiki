@@ -109,6 +109,7 @@ Check whether the split already exists on each device's local radar map. If it d
 ## Related Guides
 
 - [Hardware and wiring](Hardware-Wiring)
+- [Compatibility and known limits](Compatibility-Limits)
 - [Floorplan setup](Floorplan-Setup)
 - [Zone settings and false-positive correction](Zone-Setup)
 - [Multi-device setup and coordinate fusion](Multi-Device-Setup)

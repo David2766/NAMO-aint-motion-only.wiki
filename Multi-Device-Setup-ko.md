@@ -200,6 +200,8 @@ NAMO는 최대 3개 타깃을 추적할 수 있습니다. 사람이 겹치는 �
 
 - [평면도 만들기와 편집](Floorplan-Setup-ko)
 - [대시보드 사용법](Dashboard-Guide-ko)
+- [상태와 용어](Status-Glossary-ko)
+- [네트워크와 보안](Network-Security-ko)
 - [구역 설정과 오탐 조정](Zone-Setup-ko)
 - [Home Assistant 연동](Home-Assistant-ko)
 - [문제 해결과 FAQ](Troubleshooting-ko)

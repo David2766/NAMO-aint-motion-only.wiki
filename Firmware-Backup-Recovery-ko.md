@@ -149,6 +149,8 @@ Home Assistant API 키는 별도로 관리되며 시스템 초기화로 삭제�
 ## 관련 문서
 
 - [시작하기](Getting-Started-ko)
+- [호환성과 알려진 제한](Compatibility-Limits-ko)
+- [네트워크와 보안](Network-Security-ko)
 - [다중 기기 연결과 좌표 융합](Multi-Device-Setup-ko)
 - [Home Assistant 연동](Home-Assistant-ko)
 - [문제 해결과 FAQ](Troubleshooting-ko)

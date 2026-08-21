@@ -149,6 +149,8 @@ Review [Getting Started](Getting-Started) for the complete USB installation flow
 ## Related Guides
 
 - [Getting Started](Getting-Started)
+- [Compatibility and Known Limits](Compatibility-Limits)
+- [Network and Security](Network-Security)
 - [Multi-Device Setup](Multi-Device-Setup)
 - [Home Assistant Integration](Home-Assistant)
 - [Troubleshooting and FAQ](Troubleshooting)

@@ -200,6 +200,8 @@ Remove one device before adding another. Seven includes the device from which yo
 
 - [Floorplan Setup](Floorplan-Setup)
 - [Dashboard Guide](Dashboard-Guide)
+- [Status and Terminology](Status-Glossary)
+- [Network and Security](Network-Security)
 - [Zone Settings](Zone-Setup)
 - [Home Assistant Integration](Home-Assistant)
 - [Troubleshooting and FAQ](Troubleshooting)

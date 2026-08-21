@@ -133,6 +133,7 @@ Disconnect power immediately if a component heats rapidly, voltage collapses, or
 ## Related Guides
 
 - [Getting Started](Getting-Started)
+- [Compatibility and Known Limits](Compatibility-Limits)
 - [Radar Placement and Installation Environment](Radar-Placement)
 - [Floorplan Setup](Floorplan-Setup)
 - [Zone Settings](Zone-Setup)

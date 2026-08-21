@@ -140,6 +140,7 @@ Confirm that the USB cable supports data, try another USB port, and close progra
 
 > [!CAUTION]
 > **Never expose a NAMO device directly to the public internet.** Do not publish the NAMO dashboard or API through router port forwarding, DMZ, a public IP address, a public reverse proxy, or an internet tunnel. Adding HTTPS does not make direct device exposure safe. For remote access, keep every NAMO address private and use a VPN that connects to the trusted local network.
+> See [Network and security](Network-Security) for the complete configuration policy.
 
 - Use a different ESPHome API key for every NAMO device.
 - Keep NAMO on a trusted local network.
@@ -152,3 +153,4 @@ Confirm that the USB cable supports data, try another USB port, and close progra
 - [Connect Home Assistant](Home-Assistant)
 - [Update, back up, or recover the device](Firmware-Backup-Recovery)
 - [Troubleshoot a problem](Troubleshooting)
+- [Network and security](Network-Security)

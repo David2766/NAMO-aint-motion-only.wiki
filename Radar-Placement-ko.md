@@ -109,6 +109,7 @@ mmWave 레이더는 유리와 일부 얇은 벽 너머의 사람을 감지할 �
 ## 관련 문서
 
 - [하드웨어와 배선](Hardware-Wiring-ko)
+- [호환성과 알려진 제한](Compatibility-Limits-ko)
 - [평면도 만들기와 편집](Floorplan-Setup-ko)
 - [구역 설정과 오탐 조정](Zone-Setup-ko)
 - [다중 기기 연결과 좌표 융합](Multi-Device-Setup-ko)

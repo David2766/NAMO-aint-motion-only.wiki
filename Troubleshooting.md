@@ -236,6 +236,9 @@ Start with correct wiring, power, radar placement, floorplan scale, and calibrat
 
 - [Getting Started](Getting-Started)
 - [Hardware and Wiring](Hardware-Wiring)
+- [Compatibility and Known Limits](Compatibility-Limits)
+- [Status and Terminology](Status-Glossary)
+- [Network and Security](Network-Security)
 - [Firmware Updates, Backup, and Recovery](Firmware-Backup-Recovery)
 - [Multi-Device Setup](Multi-Device-Setup)
 - [Home Assistant Integration](Home-Assistant)

@@ -133,6 +133,7 @@ LD2410C가 없으면 런타임에서 조용히 무시합니다. 장착한 경우
 ## 관련 문서
 
 - [시작하기](Getting-Started-ko)
+- [호환성과 알려진 제한](Compatibility-Limits-ko)
 - [레이더 설치 위치와 환경](Radar-Placement-ko)
 - [평면도 만들기와 편집](Floorplan-Setup-ko)
 - [구역 설정과 오탐 조정](Zone-Setup-ko)

@@ -236,6 +236,9 @@ YAML과 IP 주소를 실제 기기 값으로 바꾸세요. 문제가 발생하�
 
 - [시작하기](Getting-Started-ko)
 - [하드웨어와 배선](Hardware-Wiring-ko)
+- [호환성과 알려진 제한](Compatibility-Limits-ko)
+- [상태와 용어](Status-Glossary-ko)
+- [네트워크와 보안](Network-Security-ko)
 - [펌웨어 업데이트·백업·복구](Firmware-Backup-Recovery-ko)
 - [다중 기기 연결과 좌표 융합](Multi-Device-Setup-ko)
 - [Home Assistant 연동](Home-Assistant-ko)

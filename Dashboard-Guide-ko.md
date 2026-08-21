@@ -16,6 +16,7 @@ http://<기기-IP>/dashboard
 
 > [!CAUTION]
 > **이 주소를 공개 인터넷에 절대로 노출하지 마세요.** 포트 포워딩, DMZ, 공개 리버스 프록시 또는 인터넷 터널을 사용하지 마세요. 원격 접속이 필요하면 NAMO 기기는 로컬 네트워크에 둔 채 신뢰할 수 있는 VPN으로 해당 네트워크에 접속하세요.
+> 자세한 내용은 [네트워크와 보안](Network-Security-ko)을 확인하세요.
 
 ![NAMO 대시보드](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/01.dashboard.webp)
 
@@ -97,4 +98,6 @@ http://<기기-IP>/dashboard
 - [기기 업데이트·백업·복구](Firmware-Backup-Recovery-ko)
 - [문제 해결](Troubleshooting-ko)
 - [NAMO 최초 설치와 접속](Getting-Started-ko)
+- [상태와 용어](Status-Glossary-ko)
+- [네트워크와 보안](Network-Security-ko)
 - [대시보드 데모 열기](https://david2766.github.io/NAMO-aint-motion-only/)

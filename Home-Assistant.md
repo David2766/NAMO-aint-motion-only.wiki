@@ -134,5 +134,7 @@ A short unavailable period can occur while the route changes. If it persists, ch
 
 - [Getting Started](Getting-Started)
 - [Dashboard Guide](Dashboard-Guide)
+- [Status and Terminology](Status-Glossary)
+- [Network and Security](Network-Security)
 - [Multi-Device Setup](Multi-Device-Setup)
 - [Troubleshooting and FAQ](Troubleshooting)

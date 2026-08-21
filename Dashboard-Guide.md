@@ -16,6 +16,7 @@ On the same network, you can also try `http://<device-name>.local/dashboard`. Us
 
 > [!CAUTION]
 > **Never expose this address to the public internet.** Do not use port forwarding, DMZ, a public reverse proxy, or an internet tunnel. For remote access, keep NAMO on the local network and connect to that trusted network through a VPN.
+> See [Network and security](Network-Security) for details.
 
 ![NAMO dashboard](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/01.dashboard.webp)
 
@@ -97,4 +98,6 @@ Avoid repeatedly reloading while a floorplan save, device pairing, calibration, 
 - [Update, back up, or recover a device](Firmware-Backup-Recovery)
 - [Troubleshoot a problem](Troubleshooting)
 - [Install and open NAMO for the first time](Getting-Started)
+- [Status and terminology](Status-Glossary)
+- [Network and security](Network-Security)
 - [Open the dashboard demo](https://david2766.github.io/NAMO-aint-motion-only/)
