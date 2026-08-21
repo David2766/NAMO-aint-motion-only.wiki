@@ -13,9 +13,19 @@ NAMO는 실시간 평면도 추적, 시각적 감지 구역, 다중 기기 좌�
 
 | | English | 한국어 |
 |---|---|---|
+| First setup | [Getting started](Getting-Started) | [시작하기](Getting-Started-ko) |
+| Use the dashboard | [Dashboard guide](Dashboard-Guide) | [대시보드 사용법](Dashboard-Guide-ko) |
+| Set up a floorplan | [Floorplan setup](Floorplan-Setup) | [평면도 만들기와 편집](Floorplan-Setup-ko) |
+| Configure detection | [Zone settings](Zone-Setup) | [구역 설정과 오탐 조정](Zone-Setup-ko) |
+| Connect multiple devices | [Multi-device setup](Multi-Device-Setup) | [다중 기기 연결과 좌표 융합](Multi-Device-Setup-ko) |
+| Connect Home Assistant | [Home Assistant integration](Home-Assistant) | [Home Assistant 연동](Home-Assistant-ko) |
+| Update or recover | [Firmware, backup, and recovery](Firmware-Backup-Recovery) | [펌웨어·백업·복구](Firmware-Backup-Recovery-ko) |
+| Solve a problem | [Troubleshooting and FAQ](Troubleshooting) | [문제 해결과 FAQ](Troubleshooting-ko) |
 | Try without hardware | [Open the dashboard demo](https://david2766.github.io/NAMO-aint-motion-only/) | [대시보드 데모 열기](https://david2766.github.io/NAMO-aint-motion-only/) |
 | Install firmware | [Download the latest release](https://github.com/David2766/NAMO-aint-motion-only/releases) | [최신 릴리즈 다운로드](https://github.com/David2766/NAMO-aint-motion-only/releases) |
-| Build the hardware | [Hardware guide](https://github.com/David2766/NAMO-aint-motion-only/blob/main/hardware/README.md) | [하드웨어 제작 안내](https://github.com/David2766/NAMO-aint-motion-only/blob/main/hardware/README.ko.md) |
+| Build the hardware | [Hardware and wiring](Hardware-Wiring) | [하드웨어와 배선](Hardware-Wiring-ko) |
+| Place the radar | [Radar placement](Radar-Placement) | [레이더 설치 위치와 환경](Radar-Placement-ko) |
+| Develop or contribute | [Developer guide](Developer-Guide) | [개발자 안내](Developer-Guide-ko) |
 | Browse the source | [NAMO repository](https://github.com/David2766/NAMO-aint-motion-only) | [NAMO 저장소](https://github.com/David2766/NAMO-aint-motion-only) |
 
 For a first installation, use the `factory` image from GitHub Releases and flash it over USB with [ESPHome Web](https://web.esphome.io/). Use the `ota` image only when updating an installed NAMO device from its web dashboard.
@@ -62,9 +72,9 @@ The Wiki will contain installation and usage guides. Exact implementation contra
 
 ## Security / 보안
 
-NAMO is designed for local-network use. Do not expose an ESP32 device directly to the public internet. Each device should use its own ESPHome API encryption key, and firmware images built with private Wi-Fi credentials or personal keys must not be redistributed.
+**Never expose a NAMO device directly to the public internet.** NAMO is designed for trusted local-network use. Do not publish its dashboard or API through port forwarding, DMZ, a public IP address, a public reverse proxy, or an internet tunnel; HTTPS alone does not make direct exposure safe. Use a VPN to reach the trusted LAN when remote access is required. Each device should use its own ESPHome API encryption key, and firmware images built with private Wi-Fi credentials or personal keys must not be redistributed.
 
-NAMO는 로컬 네트워크 사용을 전제로 설계되었습니다. ESP32 기기를 인터넷에 직접 노출하지 마세요. 기기마다 별도의 ESPHome API 암호화 키를 사용하고, 개인 Wi-Fi 정보나 개인 키가 포함된 펌웨어 이미지를 배포하지 마세요.
+**NAMO 기기를 공개 인터넷에 절대로 노출하지 마세요.** NAMO는 신뢰할 수 있는 로컬 네트워크 사용을 전제로 설계되었습니다. 포트 포워딩, DMZ, 공인 IP 직접 연결, 공개 리버스 프록시 또는 인터넷 터널로 대시보드와 API를 공개하면 안 되며, HTTPS만 적용한다고 안전해지지 않습니다. 원격 접속에는 신뢰할 수 있는 LAN으로 연결되는 VPN을 사용하세요. 기기마다 별도의 ESPHome API 암호화 키를 사용하고, 개인 Wi-Fi 정보나 개인 키가 포함된 펌웨어 이미지를 배포하지 마세요.
 
 ---
 
