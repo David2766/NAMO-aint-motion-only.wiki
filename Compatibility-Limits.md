@@ -89,7 +89,7 @@ The LD2410C is a presence-retention aid, not a second spatial radar. Its distanc
 
 ### Published enclosure
 
-The published `top.3mf` and `bottom.3mf` belong to the earlier single-radar generation. They must not be assumed to fit the current dual-radar PCB.
+Use `top_dual.3mf` and `bottom_dual.3mf` for the current dual-sensor reference hardware. The unsuffixed `top.3mf` and `bottom.3mf` are for the legacy single-sensor build. The `_dual` enclosure uses a revised locking interface, so the legacy `bottom.3mf` is not compatible with `top_dual.3mf`.
 
 ### Local-network boundary
 

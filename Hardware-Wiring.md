@@ -5,7 +5,7 @@ This guide describes the public NAMO reference hardware. Verify the board revisi
 [한국어로 보기](Hardware-Wiring-ko)
 
 > [!IMPORTANT]
-> The current manufacturing package is the dual-radar PCB under `hardware/pcb/dual_sensor`. The published enclosure and several assembly photos belong to the earlier single-radar generation and may not fit the current board.
+> The current manufacturing package is the dual-radar PCB under `hardware/pcb/dual_sensor`. Its matching `top_dual.3mf` and `bottom_dual.3mf` are published under `hardware/enclosure`. The `_dual` top and bottom use a revised locking interface and must be printed as a pair; the legacy single-sensor `bottom.3mf` is not compatible with `top_dual.3mf`. Several assembly photos still show the earlier hardware generation.
 
 ## Reference Hardware
 
@@ -117,7 +117,7 @@ This staged sequence makes a wiring fault easier to isolate.
 
 ## Enclosure Status
 
-The published `top.3mf` and `bottom.3mf` fit the legacy single-radar generation. The current dual-radar enclosure is not yet published. Do not order or print the legacy enclosure for the current PCB without checking dimensions and connector clearance.
+Use [top_dual.3mf](https://github.com/David2766/NAMO-aint-motion-only/blob/main/hardware/enclosure/top_dual.3mf) and [bottom_dual.3mf](https://github.com/David2766/NAMO-aint-motion-only/blob/main/hardware/enclosure/bottom_dual.3mf) for the current dual-sensor build. The unsuffixed `top.3mf` and `bottom.3mf` remain the legacy single-sensor enclosure. Because the locking interface changed, the legacy `bottom.3mf` cannot be reused with `top_dual.3mf`.
 
 ## First Power-On Checklist
 

@@ -5,7 +5,7 @@
 [View in English](Hardware-Wiring)
 
 > [!IMPORTANT]
-> 현재 제작 기준은 `hardware/pcb/dual_sensor`의 듀얼 레이더 PCB입니다. 공개된 케이스와 일부 조립 사진은 이전 단일 레이더 세대용이므로 현재 보드와 맞지 않을 수 있습니다.
+> 현재 제작 기준은 `hardware/pcb/dual_sensor`의 듀얼 레이더 PCB이며, 이에 맞는 `top_dual.3mf`와 `bottom_dual.3mf`가 `hardware/enclosure`에 공개되어 있습니다. `_dual` 상판과 하판은 변경된 잠금 구조를 사용하므로 반드시 한 쌍으로 출력해야 합니다. 구형 단일 센서용 `bottom.3mf`는 `top_dual.3mf`와 호환되지 않습니다. 일부 조립 사진은 아직 이전 하드웨어 세대의 모습입니다.
 
 ## 기준 하드웨어
 
@@ -117,7 +117,7 @@ LD2410C가 없으면 런타임에서 조용히 무시합니다. 장착한 경우
 
 ## 케이스 공개 상태
 
-공개된 `top.3mf`와 `bottom.3mf`는 구형 단일 레이더 세대용입니다. 현재 듀얼 레이더 케이스는 아직 공개되지 않았습니다. 크기와 커넥터 여유를 확인하지 않고 구형 케이스를 현재 PCB용으로 주문하거나 출력하지 마세요.
+현재 듀얼 센서 구성에는 [top_dual.3mf](https://github.com/David2766/NAMO-aint-motion-only/blob/main/hardware/enclosure/top_dual.3mf)와 [bottom_dual.3mf](https://github.com/David2766/NAMO-aint-motion-only/blob/main/hardware/enclosure/bottom_dual.3mf)를 사용하세요. 접미사가 없는 `top.3mf`와 `bottom.3mf`는 구형 단일 센서용 케이스입니다. 잠금 구조가 변경되었으므로 구형 `bottom.3mf`를 `top_dual.3mf`와 함께 재사용할 수 없습니다.
 
 ## 최초 전원 확인 목록
 
