@@ -17,7 +17,11 @@
 
 LD2410C, PIR, 조도, 온도와 습도 센서는 선택 사항입니다. 이 센서들이 없어도 초기 설정은 가능하지만, 장착하지 않은 센서가 제공하는 기능은 사용할 수 없습니다.
 
-[사진]
+| Seeed Studio XIAO ESP32S3 | 현재 듀얼 레이더 PCB |
+| --- | --- |
+| ![Seeed Studio XIAO ESP32S3](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/hardware/7.jpg) | ![NAMO 듀얼 레이더 PCB](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/hardware/1-1.jpg) |
+| 하판을 덮기 전 1차 조립 상태 | 듀얼 레이더 케이스 완성품 |
+| ![NAMO 듀얼 레이더 기기의 하판을 덮기 전 조립 상태](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/hardware/5-1.jpg) | ![NAMO 듀얼 레이더 케이스 완성품](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/hardware/6-1.jpg) |
 
 ## 1. 펌웨어 다운로드
 
@@ -43,7 +47,7 @@ namo-v<version>-factory.bin
 
 펌웨어를 기록하는 동안에는 기기의 전원을 분리하지 마세요.
 
-[사진]
+![ESPHome Web에서 NAMO 펌웨어 설치 파일을 선택하는 화면](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/08.esphome.png)
 
 ## 3. 설정 네트워크에 연결
 
@@ -63,7 +67,7 @@ psensor7777
 http://192.168.4.1/setup
 ```
 
-[사진]
+![NAMO 최초 Wi-Fi 설정 화면](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/09.wifi_setup.png)
 
 ## 4. NAMO를 사용할 Wi-Fi에 연결
 
@@ -84,7 +88,7 @@ NAMO는 실제 연결을 확인한 뒤 Wi-Fi 정보를 저장합니다. 이 과�
 
 기기에 API 키가 이미 저장되어 있다면 설정 화면은 새 키로 교체하지 않고 기존 키를 유지합니다.
 
-[사진]
+![Wi-Fi 설정 완료 후 ESPHome API 암호화 키를 표시하는 화면](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/10.API_Key.png)
 
 ## 6. 대시보드 열기
 
@@ -103,7 +107,7 @@ http://<기기-IP>/dashboard
 
 대시보드에서 연동 방식을 선택하라는 안내가 나오면 설치 환경에 맞는 항목을 선택하고 화면의 안내를 따르세요. Home Assistant를 사용한다면 앞 단계에서 복사한 API 키가 필요합니다.
 
-[사진]
+![최초 설정을 마친 뒤 표시되는 NAMO 대시보드](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/11.initial_dashboard.png)
 
 ## 설정 완료 확인
 

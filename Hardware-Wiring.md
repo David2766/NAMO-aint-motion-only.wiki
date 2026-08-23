@@ -5,7 +5,7 @@ This guide describes the public NAMO reference hardware. Verify the board revisi
 [한국어로 보기](Hardware-Wiring-ko)
 
 > [!IMPORTANT]
-> The current manufacturing package is the dual-radar PCB under `hardware/pcb/dual_sensor`. Its matching `top_dual.3mf` and `bottom_dual.3mf` are published under `hardware/enclosure`. The `_dual` top and bottom use a revised locking interface and must be printed as a pair; the legacy single-sensor `bottom.3mf` is not compatible with `top_dual.3mf`. Several assembly photos still show the earlier hardware generation.
+> The current manufacturing package is the dual-radar PCB under `hardware/pcb/dual_sensor`. Its matching `top_dual.3mf` and `bottom_dual.3mf` are published under `hardware/enclosure`. The `_dual` top and bottom use a revised locking interface and must be printed as a pair; the legacy single-sensor `bottom.3mf` is not compatible with `top_dual.3mf`.
 
 ## Reference Hardware
 
@@ -20,9 +20,11 @@ This guide describes the public NAMO reference hardware. Verify the board revisi
 
 The current firmware and partition layout assume the 8 MB Flash / 8 MB PSRAM XIAO ESP32S3. Smaller-flash boards, boards without PSRAM, and other ESP32 families are not drop-in replacements.
 
-![Legacy NAMO PCB](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/hardware/1.jpg)
+| Seeed Studio XIAO ESP32S3 | Current dual-radar PCB |
+| --- | --- |
+| ![Seeed Studio XIAO ESP32S3](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/hardware/7.jpg) | ![NAMO dual-radar PCB](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/hardware/1-1.jpg) |
 
-The photo above shows the earlier single-radar PCB. Use it as an assembly reference only, not as the current dual-radar routing diagram.
+The dual-radar PCB shown above is the current manufacturing reference. The earlier single-radar PCB remains in the repository only as a legacy reference.
 
 ## Current Pinout
 
@@ -106,6 +108,10 @@ These sensors are optional. If PIR is omitted, keep GPIO1 electrically stable or
 7. Place the radar face against non-metallic material with a clear field of view.
 
 This staged sequence makes a wiring fault easier to isolate.
+
+| Initial enclosure assembly before fitting the bottom | Completed dual-radar enclosure |
+| --- | --- |
+| ![NAMO dual-radar assembly before fitting the enclosure bottom](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/hardware/5-1.jpg) | ![Completed NAMO dual-radar enclosure](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/hardware/6-1.jpg) |
 
 ## Placement Notes
 

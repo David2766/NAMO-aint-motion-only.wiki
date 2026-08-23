@@ -5,7 +5,7 @@
 [View in English](Hardware-Wiring)
 
 > [!IMPORTANT]
-> 현재 제작 기준은 `hardware/pcb/dual_sensor`의 듀얼 레이더 PCB이며, 이에 맞는 `top_dual.3mf`와 `bottom_dual.3mf`가 `hardware/enclosure`에 공개되어 있습니다. `_dual` 상판과 하판은 변경된 잠금 구조를 사용하므로 반드시 한 쌍으로 출력해야 합니다. 구형 단일 센서용 `bottom.3mf`는 `top_dual.3mf`와 호환되지 않습니다. 일부 조립 사진은 아직 이전 하드웨어 세대의 모습입니다.
+> 현재 제작 기준은 `hardware/pcb/dual_sensor`의 듀얼 레이더 PCB이며, 이에 맞는 `top_dual.3mf`와 `bottom_dual.3mf`가 `hardware/enclosure`에 공개되어 있습니다. `_dual` 상판과 하판은 변경된 잠금 구조를 사용하므로 반드시 한 쌍으로 출력해야 합니다. 구형 단일 센서용 `bottom.3mf`는 `top_dual.3mf`와 호환되지 않습니다.
 
 ## 기준 하드웨어
 
@@ -20,9 +20,11 @@
 
 현재 펌웨어와 파티션은 8MB Flash / 8MB PSRAM XIAO ESP32S3를 기준으로 합니다. Flash가 작거나 PSRAM이 없거나 다른 ESP32 계열인 보드는 그대로 교체해 사용할 수 없습니다.
 
-![구형 NAMO PCB](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/hardware/1.jpg)
+| Seeed Studio XIAO ESP32S3 | 현재 듀얼 레이더 PCB |
+| --- | --- |
+| ![Seeed Studio XIAO ESP32S3](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/hardware/7.jpg) | ![NAMO 듀얼 레이더 PCB](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/hardware/1-1.jpg) |
 
-위 사진은 이전 단일 레이더 PCB입니다. 조립 참고용으로만 사용하고 현재 듀얼 레이더 배선도로 사용하지 마세요.
+사진의 듀얼 레이더 PCB가 현재 제작 기준입니다. 이전 단일 레이더 PCB는 저장소에 레거시 참고 자료로만 유지됩니다.
 
 ## 현재 핀맵
 
@@ -106,6 +108,10 @@ LD2410C가 없으면 런타임에서 조용히 무시합니다. 장착한 경우
 7. 레이더 전면은 금속이 아닌 재질을 향하게 하고 시야를 확보합니다.
 
 단계별로 조립하면 배선 문제의 원인을 쉽게 분리할 수 있습니다.
+
+| 하판을 덮기 전 1차 조립 상태 | 듀얼 레이더 케이스 완성품 |
+| --- | --- |
+| ![NAMO 듀얼 레이더 기기의 하판을 덮기 전 조립 상태](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/hardware/5-1.jpg) | ![NAMO 듀얼 레이더 케이스 완성품](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/hardware/6-1.jpg) |
 
 ## 설치 위치 주의사항
 

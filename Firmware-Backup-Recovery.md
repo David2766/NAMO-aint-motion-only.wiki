@@ -22,7 +22,7 @@ Download public firmware from the project's GitHub Releases page. Do not install
 4. For a multi-device Site, update one device at a time and wait for the Site to return to a stable state before updating the next device.
 5. Keep all devices on compatible firmware versions. Rolling-upgrade combinations are not yet fully release-verified.
 
-[photo: Management/Backup page showing firmware version, selected package, and OTA space]
+![Management and Backup page showing the firmware version, selected package, and available OTA space](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/12.firmware_update.png)
 
 ## Install a Release Update
 
@@ -93,8 +93,6 @@ Settings restore is selected by default. Floorplan and statistics are optional w
 Do not edit the JSON manually. A changed checksum blocks or warns about the import, and a structurally valid but incorrect floorplan can still place zones in the wrong coordinates.
 
 For a connected Site, restore a shared floorplan only from the configuration source and wait for all devices to converge before making another shared change.
-
-[photo: Backup restore review showing settings, floorplan, statistics, warnings, and progress]
 
 ## Restart Versus Reset
 

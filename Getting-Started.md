@@ -17,7 +17,11 @@ Prepare the following:
 
 The LD2410C, PIR, light, temperature, and humidity sensors are optional. NAMO can be set up without them, but the features provided by missing sensors will not be available.
 
-[photo]
+| Seeed Studio XIAO ESP32S3 | Current dual-radar PCB |
+| --- | --- |
+| ![Seeed Studio XIAO ESP32S3](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/hardware/7.jpg) | ![NAMO dual-radar PCB](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/hardware/1-1.jpg) |
+| Initial enclosure assembly before fitting the bottom | Completed dual-radar enclosure |
+| ![NAMO dual-radar assembly before fitting the enclosure bottom](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/hardware/5-1.jpg) | ![Completed NAMO dual-radar enclosure](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/hardware/6-1.jpg) |
 
 ## 1. Download the Firmware
 
@@ -43,7 +47,7 @@ When checksums are provided with the release, compare the downloaded file with `
 
 Do not unplug the device while the firmware is being written.
 
-[photo]
+![Selecting a NAMO firmware image in ESPHome Web](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/08.esphome.png)
 
 ## 3. Join the Setup Network
 
@@ -63,7 +67,7 @@ Open this address in a browser:
 http://192.168.4.1/setup
 ```
 
-[photo]
+![NAMO initial Wi-Fi setup page](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/09.wifi_setup.png)
 
 ## 4. Connect NAMO to Your Wi-Fi
 
@@ -84,7 +88,7 @@ You will need this key when adding the device to Home Assistant. The key is not 
 
 If the device already has an API key, the setup page keeps the existing key instead of replacing it.
 
-[photo]
+![ESPHome API encryption key shown after Wi-Fi setup](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/10.API_Key.png)
 
 ## 6. Open the Dashboard
 
@@ -103,7 +107,7 @@ The device also advertises an mDNS name similar to `presence-sensor-aabbcc.local
 
 If the dashboard asks how the device will be integrated, choose the option that matches your installation and follow the on-screen handoff. Home Assistant users should keep the API key copied in the previous step.
 
-[photo]
+![NAMO dashboard after initial setup](https://raw.githubusercontent.com/David2766/NAMO-aint-motion-only/main/docs/img/11.initial_dashboard.png)
 
 ## Setup Is Complete When
 
